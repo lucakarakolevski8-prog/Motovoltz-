@@ -1,0 +1,61 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MOTOVOLTZ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <img src="images/logo.png" class="logo">
+</header>
+
+<button class="cart-btn" onclick="toggleCart()">
+Cart 🛒 (<span id="count">0</span>)
+</button>
+
+<div class="cart" id="cart">
+  <h2>Your Cart</h2>
+  <div id="cart-items"></div>
+
+  <div class="total">
+    Total: $<span id="total">0</span>
+  </div>
+
+  <button class="checkout" onclick="checkout()">Checkout</button>
+  <button onclick="toggleCart()">Close</button>
+</div>
+
+<section class="hero">
+  <h1>MOTOVOLTZ</h1>
+</section>
+
+<section class="products">
+
+  <div class="product">
+    <img src="images/ODI.jpg">
+    <h3>ODI Decal</h3>
+    <p>$10</p>
+    <button onclick="addToCart('ODI Decal',10)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/motocutz.jpg">
+    <h3>Motocutz Decal</h3>
+    <p>$10</p>
+    <button onclick="addToCart('Motocutz Decal',10)">Add to Cart</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 MOTOVOLTZ — Ride Electric</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
